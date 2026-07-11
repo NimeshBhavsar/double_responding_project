@@ -1,0 +1,17 @@
+# Core (verified working in the development sandbox)
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+
+# Simulation-based inference (NOT installed/tested in this sandbox --
+# no internet access here. Install and check bayesflow.__version__
+# against https://bayesflow.org docs; API has changed across major
+# versions, see the flag at the top of src/bayesflow_setup.py)
+bayesflow>=2.0
+tensorflow>=2.16       # or torch/jax backend, depending on your bayesflow install
+keras>=3.0
+
+# Convenience for opening notebooks/main_project.py as a real .ipynb
+jupytext
+jupyterlab
