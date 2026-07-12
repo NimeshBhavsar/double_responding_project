@@ -73,7 +73,7 @@ def prior_predictive_check(model: str, n_draws: int = 20, n_trials: int = 3000,
 
     axes[1].boxplot([np.array(all_p_dr_cor)[~np.isnan(all_p_dr_cor)],
                       np.array(all_p_dr_err)[~np.isnan(all_p_dr_err)]],
-                     labels=["P(DR | correct)", "P(DR | error)"])
+                     tick_labels=["P(DR | correct)", "P(DR | error)"])
     axes[1].set_title(f"{model}: double-response rate by initial accuracy")
     fig.tight_layout()
     if savepath:
